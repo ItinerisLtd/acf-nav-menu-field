@@ -1,0 +1,65 @@
+{
+    "name": "itinerisltd/acf-navigation-menu-field",
+    "description": "Advanced Custom Fields field type for selecting a navigation menu.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Itineris Limited",
+            "email": "dev@itineris.co.uk",
+            "homepage": "https://itineris.co.uk/",
+            "role": "Company"
+        },
+        {
+            "name": "Lee Hanbury-Pickett",
+            "homepage": "https://github.com/codepuncher",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "composer/installers": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Itineris\\AcfNavigationMenuField\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Itineris\\AcfNavigationMenuField\\Tests\\": "tests/"
+        }
+    },
+    "homepage": "https://github.com/ItinerisLtd/acf-navigation-menu-field/",
+    "support": {
+        "email": "dev@itineris.co.uk",
+        "issues": "https://github.com/ItinerisLtd/acf-navigation-menu-field/issues",
+        "source": "https://github.com/ItinerisLtd/acf-navigation-menu-field"
+    },
+    "prefer-stable": true,
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "composer/installers": true
+        },
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "0.1.x-dev"
+        }
+    },
+    "scripts": {
+        "style:check": "phpcs",
+        "style:fix": "phpcbf",
+        "test": "phpunit"
+    },
+    "require-dev": {
+        "brain/monkey": "^2.8",
+        "itinerisltd/itineris-wp-coding-standards": "^2.0",
+        "phpcompatibility/php-compatibility": "^10.0@alpha",
+        "phpunit/phpunit": "^13.5"
+    }
+}
